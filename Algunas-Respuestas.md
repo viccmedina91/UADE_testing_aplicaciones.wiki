@@ -37,4 +37,16 @@ Si, la sección de recorrer el carrito de compras junto con el proceso de confir
 
 5. Justificación de la selección de los Casos de Prueba que automatizarán
 * Prioridad, facilidad de la automatización u otros criterios?
-<img width="645" alt="CP1" src="https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/2c837f7a-4e34-40ef-91b8-ceab01872bf6">
+
+![image](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/f266f2db-d5af-4359-a627-0023777bf140)
+
+
+![image](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/f7dafd29-d5ea-4247-be93-d1f818649ae1)
+
+
+![image](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/8f8df7b5-09ee-4fee-a539-854a2fbfa485)
+
+
+![image](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/04dde2c4-4d81-42ea-9a41-a6cd445b2179)
+
+
