@@ -1,0 +1,6 @@
+# TPO: Automatización de Casos de Prueba
+## Actividades a realizar
+* Crear al menos 3 Casos de Prueba (TC, Test Cases) sobre alguna de las aplicaciones web presentadas debajo o El formato debe ser similar a los casos de prueba presentados para el ejercicio de la Calculadora (Con precondiciones, pasos de reproducción, resultados esperados, etc)
+* Crear al menos 2 Casos de Prueba Automatizados sobre alguna de las aplicaciones web presentadas debajo o De los casos de prueba que hayan creado seleccionen algunos, graben los pasos de reproducción con Selenium IDE y luego exporten el archivo pytest o Agreguen las aserciones que les permitan verificar que el TC automatizado hace las mismas (o más) verificaciones que el Caso de Prueba manual. 
+* * Esto es muy importante, y la aprobación del Trabajo Práctico dependerá en mayoritariamente de esto o Nota: Aquellos elementos dinámicos, o pop-ups en la página (por ejemplo, algún menú que se despliegue para cerrar sesión) son un poco más complejos de automatizar. Por eso, se recomienda que comiencen con TCs simples (Test Cases de navegación por las distintas páginas, acceder al carrito de compra, o completar la compra de algún producto)
+* Crear una presentación en la que documenten el proceso de resolución del TPO (los detalles de la presentación se presentan en este documento)
