@@ -20,5 +20,13 @@ Si, la sección de recorrer el carrito de compras junto con el proceso de confir
 
 * De ser así, presenten los diagramas correspondientes o Sobre los Casos de Prueba automatizados.
 
+### Diagrama de estado para el logueo:
+![Untitled Diagram drawio](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/db4396d2-0df6-4175-94ac-71b6341097dd)
+
+
+### Tabla
+![Untitled Diagram-Page-2 drawio](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/e86176bc-6f04-4826-b13f-d30eb8867335)
+
+
 5. Justificación de la selección de los Casos de Prueba que automatizarán
 * Prioridad, facilidad de la automatización u otros criterios?
