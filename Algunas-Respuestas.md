@@ -28,5 +28,9 @@ Si, la sección de recorrer el carrito de compras junto con el proceso de confir
 ![Untitled Diagram-Page-2 drawio](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/e86176bc-6f04-4826-b13f-d30eb8867335)
 
 
+### Diagrama de estado del carrito de compras
+![Untitled Diagram-Page-3 drawio](https://github.com/viccmedina91/UADE_testing_aplicaciones/assets/119750313/172cfb0c-4829-4918-aa3a-40444658b553)
+
+
 5. Justificación de la selección de los Casos de Prueba que automatizarán
 * Prioridad, facilidad de la automatización u otros criterios?
